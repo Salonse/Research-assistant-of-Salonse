@@ -1,0 +1,23 @@
+# 依赖
+node_modules/
+.venv/
+__pycache__/
+*.pyc
+
+# 运行数据 / 凭证（绝不提交）
+bili_credential.json
+config.json
+*.log
+install.log
+duty.log
+out/
+notes/
+data/
+
+# 系统
+.DS_Store
+Thumbs.db
+
+# 构建产物
+dist/
+*.tgz
